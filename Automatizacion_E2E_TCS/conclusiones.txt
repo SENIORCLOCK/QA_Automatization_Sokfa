@@ -1,0 +1,14 @@
+- Robotframework es una herramienta de automatizaciones apoyada de Selenium muy facil de utilizar liberando
+al usuario del uso de gestion de los web drivers
+
+- Este framework permite automatizar cualquier caso dentro de los navegadores
+
+- La extension de Robotframework es un gran aliado para la sintaxis y la ejecución de los casos.
+
+- Los reportes son generados automaticamente con indicadores para tener seguimiento y control de los casos y de los suites de las pruebas ya que su sintaxis es clara y 
+facil de entender lo que se esta haciendo y de lo que se esta probando.
+
+- Las ejecuciónes se podran visualizar el la carpeta Report_Test donde se encontrara un html con la ejecución de los casos
+y sus respectivas capturas de pantalla
+
+- Al ejecutar con framework se puede controlar t validar de mejor forma las variables, elementos, o componentes de la pagina web.

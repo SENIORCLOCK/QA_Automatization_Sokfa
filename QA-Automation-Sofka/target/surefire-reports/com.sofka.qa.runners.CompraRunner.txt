@@ -1,0 +1,21 @@
+-------------------------------------------------------------------------------
+Test set: com.sofka.qa.runners.CompraRunner
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 18.85 s <<< FAILURE! -- in com.sofka.qa.runners.CompraRunner
+Flujo de compra en SauceDemo.Compra exitosa de dos productos -- Time elapsed: 16.05 s <<< FAILURE!
+java.lang.AssertionError: 
+
+Expected: an element that is visible
+     but: no matching element found by [mensaje de confirmación located with: [data-test='complete-header']]
+	at net.serenitybdd.screenplay.ErrorTally.throwSummaryExceptionFrom(ErrorTally.java:38)
+	at net.serenitybdd.screenplay.ErrorTally.reportAnyErrors(ErrorTally.java:32)
+	at net.serenitybdd.screenplay.Actor.should(Actor.java:397)
+	at net.serenitybdd.screenplay.waits.WaitUntilBuilder$1.performAs(WaitUntilBuilder.java:29)
+	at net.serenitybdd.screenplay.Actor.performTask(Actor.java:299)
+	at net.serenitybdd.screenplay.Actor.perform(Actor.java:274)
+	at net.serenitybdd.screenplay.Actor.performSilently(Actor.java:254)
+	at net.serenitybdd.screenplay.Actor.attemptsTo(Actor.java:211)
+	at net.serenitybdd.screenplay.Actor.attemptsTo(Actor.java:222)
+	at com.sofka.qa.stepdefinitions.CompraStepDefinitions.deberiaVisualizarElMensajeDeConfirmacion(CompraStepDefinitions.java:71)
+	at ✽.debería visualizar el mensaje de confirmación "Thank you for your order"(file:///C:/Users/jose_/Desktop/QA-Automation-Sofka/src/test/resources/features/compra.feature:12)
+

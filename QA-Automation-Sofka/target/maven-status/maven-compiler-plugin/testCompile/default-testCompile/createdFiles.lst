@@ -1,0 +1,14 @@
+com\sofka\qa\ui\ProductsPage.class
+com\sofka\qa\tasks\Autenticarse.class
+com\sofka\qa\ui\CheckoutInformationPage.class
+com\sofka\qa\ui\CheckoutOverviewPage.class
+com\sofka\qa\questions\MensajeConfirmacion.class
+com\sofka\qa\tasks\AgregarProductos.class
+com\sofka\qa\tasks\CompletarFormularioCompra.class
+com\sofka\qa\ui\CheckoutCompletePage.class
+com\sofka\qa\tasks\VisualizarCarrito.class
+com\sofka\qa\ui\LoginPage.class
+com\sofka\qa\ui\CartPage.class
+com\sofka\qa\runners\CompraRunner.class
+com\sofka\qa\tasks\FinalizarCompra.class
+com\sofka\qa\stepdefinitions\CompraStepDefinitions.class

@@ -1,0 +1,17 @@
+-------IMPORTANTE-------
+- Para el escenario 2 y 4 KArate no puede captura ni validar el pop-up visual propio de la pagina WEB , Karate solo interactua con
+la API HTML, no con la UI. tanto el login fallido como el signup con usuario existente devuelven status 200, por escenario
+aunque la operacion sea "correcta" en la logica del login, la API responde sioempre con 200 y lo unico que se hizo es guardar la respuesta y revisarla,
+para ver que contenga el mensaje de error.
+
+
+- Karate con Maven es una combinación fuerte y sencilla de entender para poder construir el software que permita el desarrollo
+de pruebas automatizadas
+
+- La configuración de Java + Maven es esencial para poder correr estas automatizaciones
+
+- La integración con Maven permite escalar el proyecto, agregar dependencias, generar reportes y combinarlo 
+con pipelines CI/CD si se requiere.
+
+- La extensión de Karate Runner es una gran ayuda para la sintaxis y la ejecución de los casos, al ser mas visual permite a todos poder ejecutarlos.
+
